@@ -1,0 +1,18 @@
+{
+    "default": {
+        "paths": [
+            "src/test/features/**/*.feature"
+        ],
+        "require": [
+            "src/test/steps/**/*.ts"
+        ],
+        "dryRun": true,
+        "publishQuiet": true,
+        "format": [
+            "progress"
+        ],
+        "formatOptions": {
+            "snippetInterface": "async-await"
+        }
+    }
+}
